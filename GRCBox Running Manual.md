@@ -1,5 +1,3 @@
-# GRCBox Running Manual
-
 This page document the prerequisites for running the GRCBox server into the raspberrypy (or whatever linux node)
 ## Download
 ### JAR File
