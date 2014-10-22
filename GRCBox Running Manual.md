@@ -14,13 +14,14 @@ You can configure the name of the network editing /etc/hostapd/hostapd.conf befo
 
 A configuration file called config.json must be present in the running directory. Since Json does not support comments this page is the only documentation for that file.
 
-`{`
-  `"@class" : "es.upv.grc.grcbox.server.GrcBoxConfig",`
-  `"innerInterfaces" : [ "eth1" ],`
-  `"outerInterfaces" : [ "eth0", "wlan0" ],`
-  `"debug" : true,`
-  `"keepAliveTime" : 100000`
-`}`
+```{  
+   "@class" : "es.upv.grc.grcbox.server.GrcBoxConfig",  
+   "innerInterfaces" : [ "eth1" ],  
+   "outerInterfaces" : [ "eth0", "wlan0" ],  
+   "debug" : true,  
+   "keepAliveTime" : 100000  
+}```  
+
 
     @class :don't touch this line
     “innerInterfaces” : [ <a list of inner interfaces separated by a comma> “wlan0”],
