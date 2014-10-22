@@ -16,9 +16,10 @@ A configuration file called config.json must be present in the running directory
 
 `{`
   `"@class" : "es.upv.grc.grcbox.server.GrcBoxConfig",`
-  `"innerInterfaces" : [ "wlan0" ],`
-  `"outerInterfaces" : [ "wlan1", "wlan2" ],`
-  `"keepAliveTime" : 10000.0`
+  `"innerInterfaces" : [ "eth1" ],`
+  `"outerInterfaces" : [ "eth0", "wlan0" ],`
+  `"debug" : true,`
+  `"keepAliveTime" : 100000`
 `}`
 
     @class :don't touch this line
