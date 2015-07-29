@@ -43,7 +43,7 @@ router.attach("/apps/{appId}/rules/{ruleId}", authenticated(RuleServerResource.c
 ```
 
 ### RulesDB
-This is the most important class of the GrcBoxServer. It keeps a database of the applications and rules registered in the server. It also instatiates a NetworkInterfaceManager to monitor the status of the network interfaces. When a new rule is added or a rule has to be removed, it calls the class IpTablesManager. Routing rules are created using shell commands.
+This is the most important class of the GrcBoxServer. It keeps a database of the applications and rules registered in the server. It also instantiates a NetworkInterfaceManager to monitor the status of the network interfaces. When a new rule is added or a rule has to be removed, it calls the class IpTablesManager. Routing rules are created using shell commands.
 
 ### IpTablesManager
 The IpTablesManager class start the "iptables-restore" command when the server is started, new rules are written through a file pipe to the "iptables-restore" stdio stream.
@@ -51,7 +51,7 @@ The IpTablesManager class start the "iptables-restore" command when the server i
 ### NetworkInterfaceManager
 This class monitors the status of the network interfaces and notifies the RulesDB class every time an event occurs. It also supports Access Point management [only in branch aplisting]. To monitor the status of the interfaces it uses the NetworkManager's DBus interface through the classes contained in the project NMDbusIface.
 
-### Port-based Routing Policy and IP routing configuration 
+## Port-based Routing Policy and IP routing configuration 
 To implement the port-based routing we have followed this manual http://www.linuxhorizon.ro/iproute2.html. Everything is implemented in the RulesDB class. The purpose of this example is to illustrate the use of the Port-based Routing on linux manually.
 
 ### Manual Example 
