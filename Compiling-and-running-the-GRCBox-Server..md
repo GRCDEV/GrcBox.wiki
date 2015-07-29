@@ -4,6 +4,9 @@ First we explain how you can compile the GrcBoxServer.jar and then how to run it
 
 There is a ready to run RaspberryPi image available. It is not always updated to the last GRCBoxServer.jar version but it will save you most the configuration steps. Go to the end of this page to get information about it.
 
+
+
+## Compiling the GRCBox Server
 ### Dependencies
 Compiling the GrcBoxServer requires the following packages from the Debian repository:
 
@@ -11,7 +14,7 @@ Compiling the GrcBoxServer requires the following packages from the Debian repos
 > * network-manager
 > * ant
 
-## Compiling the GRCBox Server
+
 To compile the GrcBoxServer simply open a terminal at /GrcBoxServer and compile it using ant:
 ```
 $ant -f exportJar.xml
