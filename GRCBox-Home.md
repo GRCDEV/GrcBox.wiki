@@ -9,3 +9,4 @@ This wiki will try to help you with some documentation.
 
 * If you want to help or take care of the development of the GRCBox go to [[How the GRCBox Server Works]]
 
+If there is some error in the Wiki or you have any problem compiling, installing, or running the GRCBox or developing your own GRCBox application, **open a new Issue**.
