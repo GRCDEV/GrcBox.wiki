@@ -14,7 +14,7 @@ The rest of this section explains how the GrcBoxServer works. The idea is to hel
 
 The GrcBox server is divided in several packages and classes that interact to provide the desired functionality.
 
-The JAVADoc of the project can be found [[http://grcdev.github.io/GrcBox/doc/ |at our github site]]. In this section we describe only the most inportant classes.
+The JAVADoc of the project can be found [at our github site](http://grcdev.github.io/GrcBox/doc/). In this section we describe only the most inportant classes.
 
 ### GrcBoxServerApplication
 This class configures and instantiates the REST server. It also configure and starts the RulesDB class and the NetworkInterfaceManager class.
