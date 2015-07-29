@@ -1,4 +1,4 @@
-This page explain how to compile and run the GRCBoxServer in your computer. This document assumes that you have got the code and read [this|Getting the GRCBox code].
+This page explain how to compile and run the GRCBoxServer in your computer. This document assumes that you have got the code and read [[this|Getting-the-GRCBox-code]].
 
 First we explain how you can compile the GrcBoxServer.jar and then how to run it in your computer.
 
