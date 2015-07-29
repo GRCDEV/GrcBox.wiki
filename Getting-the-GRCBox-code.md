@@ -1,4 +1,3 @@
-# Getting the code
 To get the code simply clone this repository by:
 ```
 $ git clone git@github.com:GRCDEV/GrcBox.git
