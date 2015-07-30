@@ -1,5 +1,5 @@
 # Thanks for coming!
-If you are here I assume you are interested in our research :)
+The GRCBox allows to implement phone 2 phone communication between different vehicles. If you are here I assume you are interested in our research :).
 
 This wiki will try to help you with some documentation. 
 
