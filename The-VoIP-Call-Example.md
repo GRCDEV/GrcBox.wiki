@@ -21,4 +21,4 @@ Now, in any of your devices make a VoIP call using Linphone to the _external ip 
 
 After making the call the remote phone should start ringing. 
 
-*Just talk!*
+**Just talk!**
