@@ -22,6 +22,7 @@ You are almost there and your GRCBox is almost ready, but there are some files y
 
 * Configure the mac address of your interfaces at /etc/udev/rules.d/
 * Configure your own ad-hoc network if you want it.
+
 [This page](https://github.com/GRCDEV/GrcBox/wiki/Compiling-and-running-the-GRCBox-Server) can help you.
 
 The image has been configure to auto load the modules required for VoIp, so now you can run [[The VoIP Call Example]]
