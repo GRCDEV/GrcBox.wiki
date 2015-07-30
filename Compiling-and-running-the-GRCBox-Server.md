@@ -11,6 +11,10 @@ Compiling the GrcBoxServer requires the following packages from the Debian repos
 > * lib-dbus-java
 > * network-manager
 > * ant
+> * hostapd
+> * dnsmasq
+> * iptables-persistent
+
 
 
 To compile the GrcBoxServer simply open a terminal at /GrcBoxServer and compile it using ant:
