@@ -18,3 +18,7 @@ You have to define the rule on both devices.
 
 Now, in any of your devices make a VoIP call using Linphone to the _external ip address_ of the remote GRCBox. You can check it on the Ifaces tab of the GRCBoxRules application of the remote node. Mine looks like this:
 ![](http://www.grc.upv.es/software/grcbox/LinphoneCall.png)
+
+After making the call the remote phone should start ringing. 
+
+*Just talk!*
