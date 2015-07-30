@@ -1,8 +1,8 @@
 This page explain how to compile and run the GRCBoxServer in your computer. This document assumes that you have got the code and read [[this|Getting-the-GRCBox-code]].
 
-First we explain how you can compile the GrcBoxServer.jar and then how to run it in your computer.
+* First we explain how you can compile the GrcBoxServer.jar and then how to run it in your computer.
 
-There is a ready to run RaspberryPi image available. It is not always updated to the last GRCBoxServer.jar version but it will save you most the configuration steps. Go to the [[last section|Compiling-and-running-the-GRCBox-Server#ready-to-run-raspberry-pi-image]] to get information about it.
+* There is a ready to run RaspberryPi 2 image available. It is not always updated to the last GRCBoxServer.jar version but it will save you most the configuration steps. Go to [[Ready to Run Raspberry Pi 2 image]] to get information about it.
 
 ## Compiling the GRCBox Server
 ### Dependencies
@@ -403,9 +403,3 @@ printf "Launching the GrcBoxServer logging to /root/GrcBoxServer.log"
 exit 0
 ```
 
-# Ready to Run Raspberry Pi image
-You can download a ready-to-run raspberry Pi disk image from here: http://www.grc.upv.es/software/grcbox/GrcBoxTestVANET.img.gz
-
-Uncompress and copy it to your SD using dd. When installed in a raspberry pi with 2 wifi interfaces, it will create a network called GrcBoxX (where * is a number) and connect to an ad-hoc network called “testVANET” with the second interface. It will also started the GrcBoxServer listening on the wlan0 interface.
-
-You can configure the name of the network editing /etc/hostapd/hostapd.conf before running your RPi. If you are oing to install the same image in several RPis to get an ad-hoc network, remember to change the IP of the wlan1 interface editing the file located in /etc/NetworkManager/system-connections/testVANET.
