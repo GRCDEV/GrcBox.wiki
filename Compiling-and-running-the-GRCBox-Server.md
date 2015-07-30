@@ -41,6 +41,8 @@ Now you have a GrcBoxServer.jar file in the root repository directory. You can c
 
 * Need to install librocksaw (included in GRCBox repository).
 
+* If we want to be able to use SIP calls through the GRCBox we the kernel to load the nf_contrack_sip and nf_nat_sip.
+
 ## Software Version
 
 This documentation has been validated on Debian “jessie/sid” using the following packages:
