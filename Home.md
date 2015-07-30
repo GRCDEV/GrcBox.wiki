@@ -1,6 +1,8 @@
 # Thanks for coming!
 The GRCBox allows to implement phone 2 phone communication between different vehicles. If you are here I assume you are interested in our research :).
 
+[This paper](http://www.grc.upv.es/software/grcbox/Mobiquitous.pdf) explains what is the GRCBox and what you can expect from it.
+
 This wiki will try to help you with some documentation. 
 
 * If you want to install a GRCBox from scratch you should start at [[Getting the GRCBox code]], then you should go to [[Compiling and running the GRCBox Server]], once you have your GRCBox running you will like to test it with [[The VoIP Call Example]].
