@@ -1,8 +1,8 @@
 This page explain how to compile and run the GRCBoxServer in your computer. This document assumes that you have got the code and read [[this|Getting-the-GRCBox-code]].
 
-* First we explain how you can compile the GrcBoxServer.jar and then how to run it in your computer.
+* First we explain how you can compile the GrcBoxServer.jar and then how to run it in your computer (Rpi).
 
-* There is a ready to run RaspberryPi 2 image available. It is not always updated to the last GRCBoxServer.jar version but it will save you most the configuration steps. Go to [[Ready to Run Raspberry Pi 2 image]] to get information about it.
+* There is a ready to run RaspberryPi 2 image available. It is not always updated to the last GRCBoxServer.jar version but it will save you most of the configuration steps. Go to [[Ready to Run Raspberry Pi 2 image]] to get information about it.
 
 ## Compiling the GRCBox Server
 ### Dependencies
