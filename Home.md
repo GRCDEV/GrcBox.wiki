@@ -5,6 +5,8 @@ The GRCBox allows to implement phone 2 phone communication between different veh
 
 This wiki will try to help you with some documentation. 
 
+* The easiest way to get your GRCBox up and running is to download our ready-to-install [[RaspberryPi2 image | Ready to Run Raspberry Pi 2 image]].
+
 * If you want to install a GRCBox from scratch you should start at [[Getting the GRCBox code]], then you should go to [[Compiling and running the GRCBox Server]], once you have your GRCBox running you will like to test it with [[The VoIP Call Example]].
 
 * If you want to develop your own applications because some friend has a GRCBox running go to [[How to Create your Own GRCBox Application]].
