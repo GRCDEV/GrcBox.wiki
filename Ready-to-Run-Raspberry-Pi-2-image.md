@@ -1,5 +1,5 @@
 ## Download it
-Download a ready to run RaspberryPi2 image: 
+Download a ready to run [[RaspberryPi2 image| http://www.grc.upv.es/software/grcbox/GRCBoxImage-20152610.img.tar.gz]]: 
 
 `$ wget http://www.grc.upv.es/software/grcbox/GRCBoxImage-20152610.img.tar.gz`
 
