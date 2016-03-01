@@ -1,4 +1,5 @@
-# Thanks for coming!
+# Welcome to the GRCBos homepage.
+
 The GRCBox allows to implement phone 2 phone communication between different vehicles. If you are here I assume you are interested in our research :).
 
 [This paper](http://www.grc.upv.es/software/grcbox/Mobiquitous.pdf) explains what the GRCBox is and what you can expect from it.
