@@ -1,8 +1,8 @@
 # Welcome to the GRCBox homepage.
 The GRCBox offers an architecture that extends the in-vehicle connectivity by providing both inter- and intra-vehicular
-communication support. [This paper](http://www.grc.upv.es/software/grcbox/Mobiquitous.pdf) explains what the GRCBox is and what you can expect from it.
+communication support. In the Pubblication paragraph below, you'll find links to papers that explain in detail what the GRCBox is and what you can expect from it.
 
-This wiki will help you in building a GRCBox based system.
+The objectives of this wiki is to give the guidelines to build a GRCBox based system.
 
 * The easiest way to get your GRCBox up and running is to download our ready-to-install [[RaspberryPi2 image | Ready to Run Raspberry Pi 2 image]].
 
