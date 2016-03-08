@@ -29,11 +29,11 @@ Then you'll need:
 > * libdbus-java
 
 This documentation has been validated using a Raspbian GNU/Linux 8 (jessie) (Release date: 2016-02-26 ), using the following packages versions: Apache Ant(TM) v1.9.4, hostapd v2.3, Dnsmasq v2.72. 
-<!-- ifplugd 0.28-19 -->
-Issue may be found for any other version of the software.
+Issues may be found for any other version of the software.
+<!-- eliminado "ifplugd 0.28-19" -->
 
 
-Finally, you'll have to install the version 1.1.9 of the `network-manager` package, which, at the moment of this writing (March 8th, 2016) is in the _testing_ status. To do this you'll have to use [`apt-pinning`](https://wiki.debian.org/es/AptPreferences).
+Then, you have to install the version 1.1.91 of the `network-manager` package, which, at the moment of this writing (March 8th, 2016) is in the _testing_ status. To do this you'll have to use [`apt-pinning`](https://wiki.debian.org/es/AptPreferences).
 You have to configure the `/etc/apt/preferences` file with the following content:
 ```
 Package: * 
@@ -57,8 +57,8 @@ $ sudo aptitude install -t testing network-manager
 ```
 The first option should be the proper one.
 
-### Installing RockSaw Library
-The RockSaw library is used to provide a MulticastProxy needed for MulticastRules. To install the RockSaw library follow these steps:
+
+Finally, you'll have to install the RockSaw library which is used to provide a MulticastProxy needed for MulticastRules. To install the RockSaw library follow these steps:
 
 ```
 $ wget https://www.savarese.com/downloads/rocksaw/rocksaw-1.1.0-src.tar.gz #Download it from https://www.savarese.com/software/rocksaw/
