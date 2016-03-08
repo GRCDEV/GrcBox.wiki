@@ -6,7 +6,7 @@ The objectives of this wiki is to give the guidelines to build a GRCBox based sy
 
 * The easiest way to get your GRCBox up and running is to download our ready-to-install [[RaspberryPi2 image | Ready to Run Raspberry Pi 2 image]].
 
-* If you want to install a GRCBox from scratch you should start by "[[Getting the GRCBox code]]", then proceed by "[[How to compile and execute a GRCBox Server]]". 
+* If you want to install a GRCBox from scratch you should start by "[[Getting the GRCBox code]]", then proceed by "[[How to compile and execute a  GRCBox Server]]". 
 
 Once you have your GRCBox running you may want to test it with [[The VoIP Call Example]].
 
