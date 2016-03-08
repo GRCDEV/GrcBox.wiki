@@ -1,4 +1,4 @@
-To get the code simply clone this repository by:
+To get the code, simply clone this repository by:
 ```
 $ git clone https://github.com/GRCDEV/GrcBox.git
 ```
