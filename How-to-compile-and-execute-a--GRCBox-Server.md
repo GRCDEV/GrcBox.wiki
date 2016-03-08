@@ -28,7 +28,9 @@ Then you'll need:
 > * iptables-persistent
 > * libdbus-java
 
-This documentation has been validated using a Raspbian GNU/Linux 8 (jessie) (Release date: 2016-02-26 ), using the following packages versions: Apache Ant(TM) v1.9.4, hostapd v2.3, Dnsmasq v2.72, <!-- ifplugd 0.28-19 -->Both, this document as well as the GrcBox may not be valid for any other version of the software.
+This documentation has been validated using a Raspbian GNU/Linux 8 (jessie) (Release date: 2016-02-26 ), using the following packages versions: Apache Ant(TM) v1.9.4, hostapd v2.3, Dnsmasq v2.72. 
+<!-- ifplugd 0.28-19 -->
+Issue may be found for any other version of the software.
 
 
 Finally, you'll have to install the version 1.1.9 of the `network-manager` package, which, at the moment of this writing (March 8th, 2016) is in the _testing_ status. To do this you'll have to use [`apt-pinning`](https://wiki.debian.org/es/AptPreferences).
@@ -165,7 +167,7 @@ A configuration file called config.json must be present in the running directory
 {  
    "@class" : "es.upv.grc.grcbox.server.GrcBoxConfig",  
    "innerInterfaces" : [ "wlan0" ],  
-   "outerInterfaces" : [ "wlan1", "wlan2" ],  
+   "outerInterfaces" : [ "wlan1" ],  
    "debug" : false,  
    "keepAliveTime" : 100000  
 }
@@ -186,7 +188,7 @@ The server must be run as root. Once the server is running smartphones associate
 To run the server we need to load the JNI library to our path. Try to run it:
 
 ```
-# LD_LIBRARY_PATH=/usr/lib/jni java -jar /root/GrcBoxServer.jar
+# LD_LIBRARY_PATH=/usr/lib/jni java -jar GrcBoxServer.jar
 Jul 10, 2015 9:36:05 AM es.upv.grc.grcbox.server.GrcBoxServerApplication main
 INFO: Working Directory = /root
 Jul 10, 2015 9:36:10 AM es.upv.grc.grcbox.server.networkInterfaces.NetworkInterfaceManager readDevicesInfo
