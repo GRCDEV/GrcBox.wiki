@@ -1,6 +1,6 @@
 # Welcome to the GRCBox homepage.
 The GRCBox offers an architecture that extends the in-vehicle connectivity by providing both inter- and intra-vehicular
-communication support. In the Pubblication paragraph below, you'll find links to papers that explain in detail what the GRCBox is and what you can expect from it.
+communication support. In the Publications paragraph below, you'll find links to papers that explain in detail what the GRCBox is and what you can expect from it.
 
 The objectives of this wiki is to give the guidelines to build a GRCBox based system.
 
