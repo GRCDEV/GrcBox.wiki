@@ -1,11 +1,11 @@
 This page explains how to compile and run the GRCBoxServer in your RPI2 device. The installation instruction are based on a [RASPBERRY PI 2 model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) with a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-02-26 installed.
-We use a 8 GB SD card, so before installing anything is better to expand the available filesystem to the maximum (sudo raspi-config => Expand Filesystem`).
+We use a 8 GB SD card, so before installing anything is better to expand the available filesystem to the maximum (`sudo raspi-config => Expand Filesystem`).
 
 Remember that there is a ready to run _image_ available. It is not always updated to the latest `GRCBoxServer.jar` version but it will save you most of the configuration steps. Go to the "[[Ready to Run Raspberry Pi 2 image]]" section to get information about it.
 
 ## Installing the required software
 
-Compiling the GrcBoxServer requires the following packages to be installed (`sudo apt-get install ...`) from the Debian repository.
+Compiling the GrcBoxServer requires various packages to be installed (`sudo apt-get install ...`) from the Debian repository.
 
 First of all you need the version 8 of the Java JDK, so:
 ```
@@ -13,14 +13,40 @@ $ sudo apt-get install openjdk-8-jdk
 ```
 
 Then you'll need:
+
 > * ant
 > * hostapd
 > * dnsmasq
 > * iptables-persistent
 > * libdbus-java
 
+Finally, you'll have to install the version 1.1.9 of the `network-manager` package, which, at the moment of this writing is in the _testing_ status. To do this you'll have to use [`apt-pinning`](https://wiki.debian.org/es/AptPreferences).
+You have to configure the `/etc/apt/preferences` file with the following content:
+```
+Package: * 
+Pin: release a=stable 
+Pin-Priority: 900 
 
-> * network-manager
+Package: * 
+Pin: release o=Debian 
+Pin-Priority: -10 
+```
+and the `/etc/apt/sources.list` file with the following content:
+```
+deb http://mirrordirector.raspbian.org/raspbian/ stable main contrib non-free rpi 
+deb http://mirrordirector.raspbian.org/raspbian/ testing main contrib non-free rpi 
+```
+
+Execute:
+```
+$ sudo aptitude update
+$ aptitude install -t testing network-manager
+```
+
+
+
+
+
 
 
 ## Compiling the GRCBox Server
