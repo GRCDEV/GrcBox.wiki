@@ -20,7 +20,7 @@ $ export JDK_HOME = $JAVA_HOME_
 ```
 should work.
 
-Then you'll need:
+Then you'll need to install the following packages:
 
 > * ant
 > * hostapd
