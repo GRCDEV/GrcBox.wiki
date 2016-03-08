@@ -11,6 +11,14 @@ First of all you need the version 8 of the Java JDK, so:
 ```
 $ sudo apt-get install openjdk-8-jdk
 ```
+Infos on how to configure the correct version can be found [here](http://www.savagehomeautomation.com/raspi-jdk8). Something similar to
+```
+$ sudo update-java-alternatives -s jdk-8-oracle-arm32-vfp-hflt 
+$ export JAVA_HOME="/usr/lib/jvm/jdk-8-oracle-arm32-vfp-hflt"
+$ export PATH=$PATH:$JAVA_HOME/bin 
+$ export JDK_HOME = $JAVA_HOME_
+```
+should work.
 
 Then you'll need:
 
@@ -20,7 +28,10 @@ Then you'll need:
 > * iptables-persistent
 > * libdbus-java
 
-Finally, you'll have to install the version 1.1.9 of the `network-manager` package, which, at the moment of this writing is in the _testing_ status. To do this you'll have to use [`apt-pinning`](https://wiki.debian.org/es/AptPreferences).
+This documentation has been validated using a Raspbian GNU/Linux 8 (jessie) (Release date: 2016-02-26 ), using the following packages versions: Apache Ant(TM) v1.9.4, hostapd v2.3, Dnsmasq v2.72, <!-- ifplugd 0.28-19 -->Both, this document as well as the GrcBox may not be valid for any other version of the software.
+
+
+Finally, you'll have to install the version 1.1.9 of the `network-manager` package, which, at the moment of this writing (March 8th, 2016) is in the _testing_ status. To do this you'll have to use [`apt-pinning`](https://wiki.debian.org/es/AptPreferences).
 You have to configure the `/etc/apt/preferences` file with the following content:
 ```
 Package: * 
@@ -42,11 +53,18 @@ then execute:
 $ sudo aptitude update
 $ sudo aptitude install -t testing network-manager
 ```
+The first option should be the proper one.
 
+### Installing RockSaw Library
+The RockSaw library is used to provide a MulticastProxy needed for MulticastRules. To install the RockSaw library follow these steps:
 
-
-
-
+```
+$ wget https://www.savarese.com/downloads/rocksaw/rocksaw-1.1.0-src.tar.gz #Download it from https://www.savarese.com/software/rocksaw/
+$ tar -xzvpf rocksaw-1.1.0-src.tar.gz #Uncompress
+$ cd rocksaw-1.1.0-src
+$ ant compile.jni #Compile jni code, jar is already included in GrcBoxServer.jar
+$ sudo cp lib/librocksaw.so /usr/lib/jni #copy the jni library to our path
+```
 
 
 ## Compiling the GRCBox Server
@@ -74,16 +92,6 @@ Before running the GRCBox Server, there are some steps you must perform.
 1. You need to install the `librocksaw` (included in GRCBox repository .\lib).
 1. ¿¿¿¿If we want to be able to use SIP calls through the GRCBox we the kernel to load the nf_contrack_sip and nf_nat_sip.???
 
-### Software Versions
-
-This documentation has been validated on Debian “jessie/sid” using the following packages:
-
-> * hostapd 2.2
-> * Dnsmasq 2.71
-> * ifplugd 0.28-19
-> * network-manager 0.9.10
-
-Both, this document as well as the GrcBox may not be valid for any other version of the software.
 
 ## Configuring the dependencies
 
@@ -142,19 +150,6 @@ net.ipv4.ip_forward=1
 net.ipv6.conf.all.forwarding=1
 ```
 
-### Installing RockSaw Library
-
-The RockSaw library is used to provide a MulticastProxy needed for MulticastRules. To install the RockSaw library follow these steps:
-
-```
-$ wget https://www.savarese.com/downloads/rocksaw/rocksaw-1.1.0-src.tar.gz #Download it from https://www.savarese.com/software/rocksaw/
-$ tar -xzvpf rocksaw-1.1.0-src.tar.gz #Uncompress
-$ export JDK_HOME="/usr/lib/jvm/jdk-8-oracle-arm-vfp-hflt" #Define your JDK_HOME according to your system
-    _or $ export JDK_HOME = $JAVA_HOME_
-$ cd rocksaw-1.1.0-src
-$ ant compile.jni #Compile jni code, jar is already included in GrcBoxServer.jar
-$ sudo cp lib/librocksaw.so /usr/lib/jni #copy the jni library to our path
-```
 Now you should be able to run the GrcBox.
 
 
