@@ -1,27 +1,30 @@
 This page explains how to compile and run the GRCBoxServer in your RPI2 device. The installation instruction are based on a [RASPBERRY PI 2 model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) with a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-02-26 installed.
 We use a 8 GB SD card, so before installing anything is better to expand the available filesystem to the maximum (sudo raspi-config => Expand Filesystem`).
 
+Remember that there is a ready to run _image_ available. It is not always updated to the latest `GRCBoxServer.jar` version but it will save you most of the configuration steps. Go to the "[[Ready to Run Raspberry Pi 2 image]]" section to get information about it.
 
+## Installing the required software
 
+Compiling the GrcBoxServer requires the following packages to be installed (`sudo apt-get install ...`) from the Debian repository.
 
-This document assumes that you got the code and read the "[[Getting the GRCBox code]]" section.
+First of all you need the version 8 of the Java JDK, so:
+```
+$ sudo apt-get install openjdk-8-jdk
+```
 
-
-**The first step consists in compiling the `GRCBoxServer.jar` and then execute it in your RPI2 device.** Remember that there is a ready to run _Raspberry Pi 2_ image available. It is not always updated to the latest `GRCBoxServer.jar` version but it will save you most of the configuration steps. Go to the "[[Ready to Run Raspberry Pi 2 image]]" section to get information about it.
-
-## Compiling the GRCBox Server
-
-Compiling the GrcBoxServer requires the following packages to be installed (`sudo apt-get install ...`) from the Debian repository:
-
+Then you'll need:
 > * ant
 > * hostapd
 > * dnsmasq
 > * iptables-persistent
 > * libdbus-java
+
+
 > * network-manager
 
-To compile the GrcBoxServer you need to have OpenJDK 8 available on you RPI device.
-To install it, execute: `sudo apt-get install openjdk-8-jdk` and for possible configuration issues, please check for example [here](http://www.rpiblog.com/2014/03/installing-oracle-jdk-8-on-raspberry-pi.html).
+
+## Compiling the GRCBox Server
+This document assumes that you got the code and read the "[[Getting the GRCBox code]]" section.
 
 Now, with a terminal at the `GrcBoxServer` folder execute the following:
 ```
