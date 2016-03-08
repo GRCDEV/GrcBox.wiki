@@ -1,4 +1,4 @@
-This page explains how to compile and run the GRCBoxServer in your RPI2 device. This document assumes that you got the code and read the "[[1. Getting-the-GRCBox-code]]" section.
+This page explains how to compile and run the GRCBoxServer in your RPI2 device. This document assumes that you got the code and read the "[[Getting the GRCBox code]]" section.
 
 **The first step consists in compiling the `GRCBoxServer.jar` and then execute it in your RPI2 device.** Remember that there is a ready to run _Raspberry Pi 2_ image available. It is not always updated to the latest `GRCBoxServer.jar` version but it will save you most of the configuration steps. Go to the "[[Ready to Run Raspberry Pi 2 image]]" section to get information about it.
 
