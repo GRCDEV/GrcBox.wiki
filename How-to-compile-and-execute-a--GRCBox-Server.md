@@ -37,10 +37,10 @@ deb http://mirrordirector.raspbian.org/raspbian/ stable main contrib non-free rp
 deb http://mirrordirector.raspbian.org/raspbian/ testing main contrib non-free rpi 
 ```
 
-Execute:
+then execute:
 ```
 $ sudo aptitude update
-$ aptitude install -t testing network-manager
+$ sudo aptitude install -t testing network-manager
 ```
 
 
