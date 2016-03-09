@@ -11,17 +11,7 @@ Before running the GRCBox Server, there are some steps you must perform.
 1. The `dnsmasq` service must also take care of dhcp requests.
 1. ¿¿¿¿If we want to be able to use SIP calls through the GRCBox we the kernel to load the nf_contrack_sip and nf_nat_sip.???
 
-This set-up can be done either [manually](#Manual-configuration) or using an [Install script](#Install-script-configuration)
-
-<!--
-# Configure it
-To configure your GRCBox follow these steps:
-
-* Boot up your Raspberry Pi with **no wifi dongle connected** to it. 
-* Use the credentials `pi:raspberry` to log in. 
-* Use `sudo su -` to get root credentials.
-* In `/root` there is a script called `InstallScript` this script will help with the configuration. The script will create the required configuration files in the current running directory. Run it with `./InstallScript`
--->
+This set-up can be done either [manually](#Manual-configuration) or using an [Install script](#Install-script-configuration). 
 
 <!-- section 2 -->
 
@@ -88,6 +78,12 @@ Now you should be able to run the GrcBox.
 <!-- section 3 -->
 
 ## Install script configuration
+
+To configure your GRCBox follow these steps:
+* Boot up your Raspberry Pi with **no wifi dongle connected** to it. 
+* Use the credentials `pi:raspberry` to log in. 
+* Use `sudo su -` to get root credentials.
+* Look for the script called `InstallScript` this script will help with the configuration. The script will create the required configuration files in the current running directory. Run it:
 
 ```
 $./InstallScript
