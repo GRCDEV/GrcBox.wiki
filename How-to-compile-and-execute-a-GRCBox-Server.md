@@ -90,7 +90,7 @@ Before you can run a GRCBox some configuration must be done. Follow the instruct
 ## Running and Configuring the GRCBoxServer
 Once you have installed and configured all the dependencies you will be able to run the GRCBoxServer, but first you need to configure it.
 
-##Configuring the GRCBoxServer
+###Configuring the GRCBoxServer
 A configuration file called config.json must be present in the running directory. Since Json does not support comments this page is the only documentation for that file. An example `config.json` file is in the repository.
 
 ```
@@ -111,14 +111,16 @@ Where:
 ```
 The server will only listen for requests from the inner interfaces.
 
-## Running the GRCBoxServer
+### Running the GRCBoxServer
 
 The server must be run as root. Once the server is running smartphones associated to your AP must be able to browse the Internet.
 
-To run the server we need to load the JNI library to our path. Try to run it:
-
+To run the server we need to load the JNI library to our path. Execute it by doing:
 ```
 # LD_LIBRARY_PATH=/usr/lib/jni java -jar GrcBoxServer.jar
+```
+The server currently is quite verbose, next verion will allow to vary the amount of information printed. You'll get something similar to:
+```
 Jul 10, 2015 9:36:05 AM es.upv.grc.grcbox.server.GrcBoxServerApplication main
 INFO: Working Directory = /root
 Jul 10, 2015 9:36:10 AM es.upv.grc.grcbox.server.networkInterfaces.NetworkInterfaceManager readDevicesInfo
@@ -142,8 +144,6 @@ ip route add table 7 default dev wlan1
 Jul 10, 2015 9:36:11 AM org.restlet.engine.connector.NetServerHelper start
 INFO: Starting the internal [HTTP/1.1] server on port 8080
 ```
-
-The server currently is quite verbose. We are working on suppressing most of the output in future releases.
 
 The GRCBoxServer is designed to recognize changes on the interfaces, when an interface goes down it will be detected:
 
