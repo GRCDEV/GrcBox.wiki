@@ -11,7 +11,7 @@ Before running the GRCBox Server, there are some steps you must perform.
 1. The `dnsmasq` service must also take care of dhcp requests.
 1. ¿¿¿¿If we want to be able to use SIP calls through the GRCBox we the kernel to load the nf_contrack_sip and nf_nat_sip.???
 
-This set-up can be done either [manually](#Manual-configuration) or using an [Install script](#Install-script-configuration)
+This set-up can be done either [manually](#manual-configuration) or using an [Install script](#install-script-configuration)
 
 <!--
 # Configure it
