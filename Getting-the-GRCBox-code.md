@@ -17,6 +17,6 @@ Each directory contains the following data:
 
 * `/AndroidRules`: This directory contains an Android application that allows to check the status of the GRCBox and define new rules. It can be used as example on how to interact with the GrcBoxLib. It is an Eclipse Android Project, hence you will need the Android plug-in to import it.
 
-Now proceed to the "[[How to compile and execute a  GRCBox Server]]" section.
+Now proceed to the "[[How to compile and execute a GRCBox Server]]" section.
 
 
