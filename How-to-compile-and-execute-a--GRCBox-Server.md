@@ -80,79 +80,9 @@ $ ant -f exportJar.xml
 
 Now you should have a `GrcBoxServer.jar` file in the root repository directory. 
 
-## Setting up your RPI2 device
+## Setting up a GRCBox
 
-Before running the GRCBox Server, there are some steps you must perform.
-
-1. Your RPI2 device must have multiple (i.e., more than 2) USB wireless (WiFi/LTE) adaptors. [[Which wireless adaptors to use]].
-1. Your USB wireless adaptors must be named consistently across reboots. **¿¿HOW??**
-1. One of the USB wireless adaptors must be configured using `hostapd` to work as a WiFi access point.
-1. IP-forwarding must be activated.
-1. The reverse path filtering must be deactivated
-1. The `dnsmasq` service must be running and configured to resolve “grcbox” **¿¿the public ip??** on the inner interface (/etc/hosts).
-1. The `dnsmasq` service must also take care of dhcp requests.
-1. You need to install the `librocksaw` (included in GRCBox repository .\lib).
-1. ¿¿¿¿If we want to be able to use SIP calls through the GRCBox we the kernel to load the nf_contrack_sip and nf_nat_sip.???
-
-
-## Configuring the dependencies
-
-### HostApd Configuration
-The hostapd file configuration is located in `/etc/hostapd/hostapd.conf`. Currently, we have configured the GRCBox access point to run without authentication. We only need to configure the ssid, the working channel, the max number of stations, and the inner interface. The configuration file looks as follows:
-```
-interface=wlan0
-logger_syslog=-1
-logger_syslog_level=2
-logger_stdout=-1
-logger_stdout_level=2
-ctrl_interface=/var/run/hostapd
-ctrl_interface_group=0
-ssid=grcbox
-country_code=ES
-hw_mode=g
-channel=1
-max_num_sta=5
-```
-### Network Configuration
-
-While the outer interfaces are managed by the network manager daemon, the inner interface must be configured in the `/etc/network/interfaces` file.
-
-```
-allow-hotplug wlan0 #This line will start hostapd whenever the interface is detected.
-iface wlan0 inet static
-    hostapd /etc/hostapd/hostapd.conf
-    address 192.168.44.1
-    netmask 255.255.255.0
-```
-
-### DNSMasq Configuration
-
-The `dnsmasq` daemon is in charge of DHCP and DNS requests. It is configured in `/etc/dnsmasq.conf`. In this file we only need to modify the DHCP range variable at line 157 which must match the public IP of the inner interface and **¿¿the interface??**. Concerning the DNS system, we also need to add a line on the /etc/hosts file to resolve the name “grcbox” to the public IP of the inner interface.
-
-```
-#dnsmasq.conf
-domain-needed
-interface=wlan0
-dhcp-range=192.168.44.50,192.168.44.55,12h
-```
-
-```
-#/etc/hosts
-#add a new line
-192.168.44.1 grcbox
-```
-
-### Ip Forwarding and Reverse Path filtering
-To make this configurations permanent we need to modify the file /etc/sysctl.conf.
-
-```
-net.ipv4.conf.default.rp_filter=0
-net.ipv4.conf.all.rp_filter=0
-net.ipv4.ip_forward=1
-net.ipv6.conf.all.forwarding=1
-```
-
-Now you should be able to run the GrcBox.
+Before you can run a GRCBox some configuration must be done. Follow the instructions in the "[[Setting up a GRCBox]]" section.
 
 
 
