@@ -85,13 +85,11 @@ Now you should have a `GrcBoxServer.jar` file in the root repository directory.
 Before you can run a GRCBox some configuration must be done. Follow the instructions in the "[[Setting up a GRCBox]]" section.
 
 
-
-<!-- comment -->
 ## Running and Configuring the GRCBoxServer
 Once you have installed and configured all the dependencies you will be able to run the GRCBoxServer, but first you need to configure it.
 
 ###Configuring the GRCBoxServer
-A configuration file called config.json must be present in the running directory. Since Json does not support comments this page is the only documentation for that file. An example `config.json` file is in the repository.
+A configuration file called `config.json` must be present in the running directory. The example `config.json` file available in the repository contains the following:
 
 ```
 {  
@@ -104,7 +102,7 @@ A configuration file called config.json must be present in the running directory
 ```
 Where:
 ```  
-@class :don't touch this line
+@class : _don't touch this line_
 “innerInterfaces” : [ <a list of inner interfaces separated by a comma> “wlan0”],
 “outerInterfaces” : [ <a list of outer interfaces separated by a comma> “wlan1”, “wlan2” ],
 “keepAliveTime” : <time between keep alive signal from registered applications> TIMEINMILISECONS.
@@ -113,13 +111,13 @@ The server will only listen for requests from the inner interfaces.
 
 ### Running the GRCBoxServer
 
-The server must be run as root. Once the server is running smartphones associated to your AP must be able to browse the Internet.
+The server must be run as root. Once the server is running, smartphones associated to your AP must be able to browse the Internet.
 
 To run the server we need to load the JNI library to our path. Execute it by doing:
 ```
-# LD_LIBRARY_PATH=/usr/lib/jni java -jar GrcBoxServer.jar
+$ LD_LIBRARY_PATH=/usr/lib/jni java -jar GrcBoxServer.jar
 ```
-The server currently is quite verbose, next verion will allow to vary the amount of information printed. You'll get something similar to:
+The server currently is quite verbose, next version will allow to vary the amount of information printed. You'll get something similar to:
 ```
 Jul 10, 2015 9:36:05 AM es.upv.grc.grcbox.server.GrcBoxServerApplication main
 INFO: Working Directory = /root
