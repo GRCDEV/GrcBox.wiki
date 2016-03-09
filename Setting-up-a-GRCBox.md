@@ -1,14 +1,4 @@
-# Configure it
-To configure your GRCBox follow these steps:
-
-* Boot up your Raspberry Pi with **no wifi dongle connected** to it. 
-* Use the credentials `pi:raspberry` to log in. 
-* Use `sudo su -` to get root credentials.
-* In `/root` there is a script called `InstallScript` this script will help with the configuration. The script will create the required configuration files in the current running directory. Run it with `./InstallScript`
-
-<!-- section 2 -->
-
-## Setting up your RPI2 device
+# Setting up your RPI2 device
 
 Before running the GRCBox Server, there are some steps you must perform.
 
@@ -19,11 +9,24 @@ Before running the GRCBox Server, there are some steps you must perform.
 1. The reverse path filtering must be deactivated
 1. The `dnsmasq` service must be running and configured to resolve “grcbox” **¿¿the public ip??** on the inner interface (/etc/hosts).
 1. The `dnsmasq` service must also take care of dhcp requests.
-1. You need to install the `librocksaw` (included in GRCBox repository .\lib).
 1. ¿¿¿¿If we want to be able to use SIP calls through the GRCBox we the kernel to load the nf_contrack_sip and nf_nat_sip.???
 
+This set-up can be done either [manually](#Manual-configuration) or using an [Install script](#Install-script-configuration)
 
-## Configuring the dependencies
+<!--
+# Configure it
+To configure your GRCBox follow these steps:
+
+* Boot up your Raspberry Pi with **no wifi dongle connected** to it. 
+* Use the credentials `pi:raspberry` to log in. 
+* Use `sudo su -` to get root credentials.
+* In `/root` there is a script called `InstallScript` this script will help with the configuration. The script will create the required configuration files in the current running directory. Run it with `./InstallScript`
+-->
+
+<!-- section 2 -->
+
+
+## Manual configuration
 
 ### HostApd Configuration
 The hostapd file configuration is located in `/etc/hostapd/hostapd.conf`. Currently, we have configured the GRCBox access point to run without authentication. We only need to configure the ssid, the working channel, the max number of stations, and the inner interface. The configuration file looks as follows:
@@ -84,7 +87,7 @@ Now you should be able to run the GrcBox.
 
 <!-- section 3 -->
 
-### Configuration script
+## Install script configuration
 
 ```
 $./InstallScript
