@@ -80,13 +80,15 @@ Now you should be able to run the GrcBox.
 ## Install script configuration
 
 To configure your GRCBox follow these steps:
-* Boot up your Raspberry Pi with **no wifi dongle connected** to it. 
+* Boot up your Raspberry Pi <!-- with **no wifi dongle connected** to it.  -->
 * Use the credentials `pi:raspberry` to log in. 
 * Use `sudo su -` to get root credentials.
-* Look for the script called `InstallScript` this script will help with the configuration. The script will create the required configuration files in the current running directory. Run it:
+* Create a directory named `install-gbox` and cd there.
+
+Now, the `InstallScript` script will create the required configuration files in the current running directory. Run it:
 
 ```
-$./InstallScript
+**$ /home/pi/GrcBox/GrcBoxServer/InstallScript**
 _______________________________________________________________________________
 * This is the GRCBox installation script.                                     *
 * This script will guide you through the GrcBox configuration.                *
@@ -110,7 +112,7 @@ resolve the name grcbox to that address
 Detecting your wifi cards. Please connect the wifi dongles...
 Press ENTER to start:
 ```
-After connecting all your wireless devices press ENTER.
+After connecting all your wireless devices, wait a few seconds and press ENTER.
 
 Then the script will now configure the hostapd daemon. First it will list your interfaces and ask you to select the inner interface, a ssid, and a channel for the inner network:
 
