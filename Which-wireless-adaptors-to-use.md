@@ -1,3 +1,14 @@
 # Which wireless adaptors to use
 
-This page will contain information on WiFi devices known to work properly when used with the GRCBox software.
+Finding the proper WiFi adaptor to be used can sometime be quite tricky. They must admit the monitor mode.
+
+Of all the adaptors we used, the most reliable are the following:
+
+[Official RASPBERRY PI USB WIFI DONGLE](https://www.raspberrypi.org/products/usb-wifi-dongle/)
+
+
+[TL-WN722N, 150Mbps High Gain Wireless USB Adapter](http://www.tp-link.com/en/products/details/cat-11_TL-WN722N.html)
+
+
+
+

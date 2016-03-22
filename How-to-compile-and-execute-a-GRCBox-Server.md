@@ -12,7 +12,6 @@ First of all you need the version 8 of the Java JDK, so:
 $ sudo apt-get install openjdk-8-jdk
 ```
 Infos on how to configure the correct version can be found [here](http://www.savagehomeautomation.com/raspi-jdk8). 
-
 Something similar to the code below should work:
 ```
 $ sudo update-java-alternatives -s jdk-8-oracle-arm32-vfp-hflt 
