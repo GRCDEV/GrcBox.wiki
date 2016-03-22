@@ -1,4 +1,4 @@
-This page explains how to compile and run the GRCBoxServer in your RPI2 device. The installation instruction are based on a [RASPBERRY PI 2 model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) with a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-02-26 installed.
+This page explains how to compile and run the GRCBoxServer in your RPI2 device. The installation instruction are based on a [RASPBERRY PI 2 model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) with a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-03-18 installed.
 We use a 8 GB SD card, so before installing anything is better to expand the available filesystem to the maximum (`sudo raspi-config => Expand Filesystem`).
 
 Remember that there is a ready to run _image_ available. It is not always updated to the latest `GRCBoxServer.jar` version but it will save you most of the configuration steps. Go to the "[[Ready to Run Raspberry Pi 2 image]]" section to get information about it.
@@ -14,12 +14,11 @@ $ sudo apt-get install openjdk-8-jdk
 Infos on how to configure the correct version can be found [here](http://www.savagehomeautomation.com/raspi-jdk8). 
 Something similar to the code below should work:
 ```
-$ sudo update-java-alternatives -s jdk-8-oracle-arm32-vfp-hflt 
-$ export JAVA_HOME="/usr/lib/jvm/jdk-8-oracle-arm32-vfp-hflt"
+$ export JAVA_HOME="/usr/lib/jvm/java-8-openjdk-armhf"
 $ export PATH=$PATH:$JAVA_HOME/bin 
-$ export JDK_HOME = $JAVA_HOME_
+$ export JDK_HOME=$JAVA_HOME
 ```
-
+<!-- maybe is not necessary $ sudo update-java-alternatives -s java-1.8.0-openjdk-armhf -->
 
 Then you'll need to install the following packages:
 
@@ -33,6 +32,7 @@ This documentation has been validated using a Raspbian GNU/Linux 8 (jessie) (Rel
 Issues may be found for any other version of the software.
 <!-- eliminado "ifplugd 0.28-19" -->
 
+<!--- PIETRO HERE!!!!! -->
 
 Then, you have to install the version 1.1.91 of the `network-manager` package, which, at the moment of this writing (March 8th, 2016) is in the _testing_ status. To do this you'll have to use [`apt-pinning`](https://wiki.debian.org/es/AptPreferences).
 You have to configure the `/etc/apt/preferences` file with the following content:
