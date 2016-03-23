@@ -13,69 +13,8 @@ Before running the GRCBox Server, there are some steps you must perform.
 
 This set-up can be done either [manually](#manual-configuration) or using an [Install script](#install-script-configuration). 
 
-<!-- section 2 -->
 
-
-## Manual configuration
-
-### HostApd Configuration
-The hostapd file configuration is located in `/etc/hostapd/hostapd.conf`. Currently, we have configured the GRCBox access point to run without authentication. We only need to configure the ssid, the working channel, the max number of stations, and the inner interface. The configuration file looks as follows:
-```
-interface=wlan0
-logger_syslog=-1
-logger_syslog_level=2
-logger_stdout=-1
-logger_stdout_level=2
-ctrl_interface=/var/run/hostapd
-ctrl_interface_group=0
-ssid=grcbox
-country_code=ES
-hw_mode=g
-channel=1
-max_num_sta=5
-```
-### Network Configuration
-
-While the outer interfaces are managed by the network manager daemon, the inner interface must be configured in the `/etc/network/interfaces` file.
-
-```
-allow-hotplug wlan0 #This line will start hostapd whenever the interface is detected.
-iface wlan0 inet static
-    hostapd /etc/hostapd/hostapd.conf
-    address 192.168.44.1
-    netmask 255.255.255.0
-```
-
-### DNSMasq Configuration
-
-The `dnsmasq` daemon is in charge of DHCP and DNS requests. It is configured in `/etc/dnsmasq.conf`. In this file we only need to modify the DHCP range variable at line 157 which must match the public IP of the inner interface and **¿¿the interface??**. Concerning the DNS system, we also need to add a line on the /etc/hosts file to resolve the name “grcbox” to the public IP of the inner interface.
-
-```
-#dnsmasq.conf
-domain-needed
-interface=wlan0
-dhcp-range=192.168.44.50,192.168.44.55,12h
-```
-
-```
-#/etc/hosts
-#add a new line
-192.168.44.1 grcbox
-```
-
-### Ip Forwarding and Reverse Path filtering
-To make this configurations permanent we need to modify the file /etc/sysctl.conf.
-
-```
-net.ipv4.conf.default.rp_filter=0
-net.ipv4.conf.all.rp_filter=0
-net.ipv4.ip_forward=1
-net.ipv6.conf.all.forwarding=1
-```
-
-Now you should be able to run the GrcBox.
-
-<!-- section 3 -->
+<!-- section Install script configuration -->
 
 ## Install script configuration
 
@@ -179,7 +118,67 @@ The last question will be repeated so you can configure as many Ad-hoc networks 
 
 Once you have finished configuring your ad-hoc networks, the script will ask you if you want to copy the generated files and make the configuration permanent. The script will also backup original files in your current directory.
 
-After the files have been copied, you can reboot your GRCBox and connect to your inner network with any device.
+
+<!-- section Manual configuration -->
+## Manual configuration
+
+### HostApd Configuration
+The hostapd file configuration is located in `/etc/hostapd/hostapd.conf`. Currently, we have configured the GRCBox access point to run without authentication. We only need to configure the ssid, the working channel, the max number of stations, and the inner interface. The configuration file looks as follows:
+```
+interface=wlan0
+logger_syslog=-1
+logger_syslog_level=2
+logger_stdout=-1
+logger_stdout_level=2
+ctrl_interface=/var/run/hostapd
+ctrl_interface_group=0
+ssid=grcbox
+country_code=ES
+hw_mode=g
+channel=1
+max_num_sta=5
+```
+### Network Configuration
+
+While the outer interfaces are managed by the network manager daemon, the inner interface must be configured in the `/etc/network/interfaces` file.
+
+```
+allow-hotplug wlan0 #This line will start hostapd whenever the interface is detected.
+iface wlan0 inet static
+    hostapd /etc/hostapd/hostapd.conf
+    address 192.168.44.1
+    netmask 255.255.255.0
+```
+
+### DNSMasq Configuration
+
+The `dnsmasq` daemon is in charge of DHCP and DNS requests. It is configured in `/etc/dnsmasq.conf`. In this file we only need to modify the DHCP range variable at line 157 which must match the public IP of the inner interface and **¿¿the interface??**. Concerning the DNS system, we also need to add a line on the /etc/hosts file to resolve the name “grcbox” to the public IP of the inner interface.
+
+```
+#dnsmasq.conf
+domain-needed
+interface=wlan0
+dhcp-range=192.168.44.50,192.168.44.55,12h
+```
+
+```
+#/etc/hosts
+#add a new line
+192.168.44.1 grcbox
+```
+
+### Ip Forwarding and Reverse Path filtering
+To make this configurations permanent we need to modify the file /etc/sysctl.conf.
+
+```
+net.ipv4.conf.default.rp_filter=0
+net.ipv4.conf.all.rp_filter=0
+net.ipv4.ip_forward=1
+net.ipv6.conf.all.forwarding=1
+```
 
 ## Where to go now
+
+After the files have been copied, you can reboot your GRCBox and connect to your inner network with any device.
+
 The image has been configure to auto load the modules required for VoIp, so now you can run [[The VoIP Call Example]]

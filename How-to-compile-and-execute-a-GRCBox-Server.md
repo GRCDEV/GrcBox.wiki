@@ -3,7 +3,7 @@ We use a 8 GB SD card, so before installing anything is better to expand the ava
 
 Remember that there is a ready to run _image_ available. It is not always updated to the latest `GRCBoxServer.jar` version but it will save you most of the configuration steps. Go to the "[[Ready to Run Raspberry Pi 2 image]]" section to get information about it.
 
-## Installing the required software
+## Installing the required packages and software
 
 Compiling the GrcBoxServer requires various packages to be installed (`sudo apt-get install ...`) from the Debian repository.
 
@@ -32,9 +32,7 @@ This documentation has been validated using a Raspbian GNU/Linux 8 (jessie) (Rel
 Issues may be found for any other version of the software.
 <!-- eliminado "ifplugd 0.28-19" -->
 
-<!--- PIETRO HERE!!!!! -->
-
-Then, you have to install the version 1.1.91 of the `network-manager` package, which, at the moment of this writing (March 8th, 2016) is in the _testing_ status. To do this you'll have to use [`apt-pinning`](https://wiki.debian.org/es/AptPreferences).
+Then, you have to install the version 1.1.91 of the `network-manager` package, which, at the moment of this writing (March 23th, 2016) is in the _testing_ status. To do this you'll have to use [`apt-pinning`](https://wiki.debian.org/es/AptPreferences).
 You have to configure the `/etc/apt/preferences` file with the following content:
 ```
 Package: * 
@@ -56,22 +54,23 @@ then execute:
 $ sudo aptitude update
 $ sudo aptitude install -t testing network-manager
 ```
-The first option should be the proper one.
+The first option should be the proper one. Then you'll have to reboot.
 
 
-Finally, you'll have to install the RockSaw library which is used to provide a MulticastProxy needed for MulticastRules. To install the RockSaw library follow these steps:
+Finally, you'll have to install the RockSaw library which is used to provide a MulticastProxy needed for MulticastRules. RockSaw is a simple API for performing network I/O with raw sockets in Java. To install the RockSaw library follow these steps:
 
 ```
-$ wget https://www.savarese.com/downloads/rocksaw/rocksaw-1.1.0-src.tar.gz #Download it from https://www.savarese.com/software/rocksaw/
-$ tar -xzvpf rocksaw-1.1.0-src.tar.gz #Uncompress
+$ wget https://www.savarese.com/downloads/rocksaw/rocksaw-1.1.0-src.tar.gz
+$ tar -xzvpf rocksaw-1.1.0-src.tar.gz
 $ cd rocksaw-1.1.0-src
 $ ant compile.jni #Compile jni code, jar is already included in GrcBoxServer.jar
-$ sudo cp lib/librocksaw.so /usr/lib/jni #copy the jni library to our path
+$ sudo cp lib/librocksaw.so /usr/lib/jni
 ```
 
 
 ## Compiling the GRCBox Server
 This document assumes that you got the code and read the "[[Getting the GRCBox code]]" section.
+We also assume that you are working as `root`(`$ sudo su -`).
 
 Now, with a terminal at the `GrcBoxServer` folder execute the following:
 ```
