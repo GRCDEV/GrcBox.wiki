@@ -1,17 +1,8 @@
 # Setting up your RPI2 device
 
-Before running the GRCBox Server, there are some steps you must perform.
+Before running the GRCBox Server, some setting must be performed. Your RPI device must have multiple (i.e., more than 2) USB wireless (WiFi/LTE) adaptors. [[Which wireless adaptors to use]]. You have to be careful that your USB wireless adaptors must be named consistently across reboots (i.e., device `wlan1` must always be the same device). 
 
-1. Your RPI2 device must have multiple (i.e., more than 2) USB wireless (WiFi/LTE) adaptors. [[Which wireless adaptors to use]].
-1. Your USB wireless adaptors must be named consistently across reboots. **¿¿HOW??**
-1. One of the USB wireless adaptors must be configured using `hostapd` to work as a WiFi access point.
-1. IP-forwarding must be activated.
-1. The reverse path filtering must be deactivated
-1. The `dnsmasq` service must be running and configured to resolve “grcbox” **¿¿the public ip??** on the inner interface (/etc/hosts).
-1. The `dnsmasq` service must also take care of dhcp requests.
-1. ¿¿¿¿If we want to be able to use SIP calls through the GRCBox we the kernel to load the nf_contrack_sip and nf_nat_sip.???
-
-This set-up can be done either [manually](#manual-configuration) or using an [Install script](#install-script-configuration). 
+This set-up can be done either [Manually](#manual-configuration) or using an [Install script](#install-script-configuration). 
 
 
 <!-- section Install script configuration -->
@@ -121,6 +112,18 @@ Once you have finished configuring your ad-hoc networks, the script will ask you
 
 <!-- section Manual configuration -->
 ## Manual configuration
+
+Beside having multiple (i.e., more than 2) USB wireless (WiFi/LTE) adaptors. [[Which wireless adaptors to use]]. You have to be careful that your USB wireless adaptors must be named consistently across reboots (i.e., device `wlan1` must always be the same device). 
+
+You must:
+1. Configure one of the USB wireless adaptors using `hostapd` to work as a WiFi access point.
+1. IP-forwarding must be activated.
+1. The reverse path filtering must be deactivated
+1. The `dnsmasq` service must be running and configured to resolve `grcbox`  on the inner interface (/etc/hosts).
+1. The `dnsmasq` service must also take care of dhcp requests.
+
+<!-- 1. ¿¿¿¿If we want to be able to use SIP calls through the GRCBox we the kernel to load the nf_contrack_sip and nf_nat_sip.??? -->
+
 
 ### HostApd Configuration
 The hostapd file configuration is located in `/etc/hostapd/hostapd.conf`. Currently, we have configured the GRCBox access point to run without authentication. We only need to configure the ssid, the working channel, the max number of stations, and the inner interface. The configuration file looks as follows:
