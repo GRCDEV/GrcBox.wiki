@@ -59,8 +59,8 @@ deb http://mirrordirector.raspbian.org/raspbian/ testing main contrib non-free r
 
 then execute:
 ```
-$ sudo aptitude update
-$ sudo aptitude install -t testing network-manager
+$ aptitude update
+$ aptitude install -t testing network-manager
 ```
 The first option should be the proper one. Then you'll have to reboot.
 
@@ -75,6 +75,7 @@ $ ant compile.jni #Compile jni code, jar is already included in GrcBoxServer.jar
 $ cp lib/librocksaw.so /usr/lib/jni
 ```
 
+In case `www.savarese.com` is not working, a copy of the library is available in the `GrcBox` folders.
 
 ## Compiling the GRCBox Server
 This document assumes that you got the code and read the "[[Getting the GRCBox code]]" section.
