@@ -4,7 +4,7 @@ The installation instruction are based on a [RASPBERRY PI 2 model B](https://www
 We use a 8 GB SD card; before installing anything is better to expand the available filesystem to the maximum (`sudo raspi-config => Expand Filesystem`).
 
 We also assume that you are working as `root` (`$ sudo su -`). The RPI must have a connection to Internet via Ethernet.
-Once installed the systems, please execute:
+Once installed the new system, please execute:
 
 ```
 $ apt-get update
