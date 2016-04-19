@@ -113,12 +113,11 @@ Once you have finished configuring your ad-hoc networks, the script will ask you
 <!-- section Manual configuration -->
 ## Manual configuration
 
-Beside having multiple (i.e., more than 2) USB wireless (WiFi/LTE) adaptors. [[Which wireless adaptors to use]]. You have to be careful that your USB wireless adaptors must be named consistently across reboots (i.e., device `wlan1` must always be the same device). 
-You must:
+The configuration steps are required to:
 
-1. Configure one of the USB wireless adaptors using `hostapd` to work as a WiFi access point.
-1. IP-forwarding must be activated.
-1. The reverse path filtering must be deactivated
+1. configure one of the USB wireless adaptors using `hostapd` to work as a WiFi access point.
+1. activate IP-forwarding.
+1. activate the reverse path filtering.
 1. The `dnsmasq` service must be running and configured to resolve `grcbox`  on the inner interface (/etc/hosts).
 1. The `dnsmasq` service must also take care of dhcp requests.
 
