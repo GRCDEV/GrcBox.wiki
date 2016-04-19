@@ -1,15 +1,23 @@
-This page explains how to compile and run the GRCBoxServer in your RPI2 device. The installation instruction are based on a [RASPBERRY PI 2 model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) with a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-03-18 installed.
-We use a 8 GB SD card, so before installing anything is better to expand the available filesystem to the maximum (`sudo raspi-config => Expand Filesystem`).
+This page explains how to compile and run the GRCBoxServer in your RPI device. There is a ready to run _image_ available. It is not always updated to the latest `GRCBoxServer.jar` version but it will save you most of the configuration steps. Go to the "[[Ready to Run Raspberry Pi 2 image]]" section to get information about it.
 
-Remember that there is a ready to run _image_ available. It is not always updated to the latest `GRCBoxServer.jar` version but it will save you most of the configuration steps. Go to the "[[Ready to Run Raspberry Pi 2 image]]" section to get information about it.
+The installation instruction are based on a [RASPBERRY PI 3 model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) using a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-03-18.
+We use a 16 GB SD card; before installing anything is better to expand the available filesystem to the maximum (`sudo raspi-config => Expand Filesystem`).
+
+We also assume that you are working as `root`(`$ sudo su -`). The RPI must have a connection to Internet via Ethernet.
+Once installed the systems, please execute:
+
+```
+$ apt-get update
+$ apt-get install git
+```
 
 ## Installing the required packages and software
 
-Compiling the GrcBoxServer requires various packages to be installed (`sudo apt-get install ...`) from the Debian repository.
+Compiling the GrcBoxServer requires various packages to be installed from the Debian repository.
 
 First of all you need the version 8 of the Java JDK, so:
 ```
-$ sudo apt-get install openjdk-8-jdk
+$ apt-get install openjdk-8-jdk
 ```
 Infos on how to configure the correct version can be found [here](http://www.savagehomeautomation.com/raspi-jdk8). 
 Something similar to the code below should work:
@@ -28,11 +36,11 @@ Then you'll need to install the following packages:
 > * iptables-persistent
 > * libdbus-java
 
-This documentation has been validated using a Raspbian GNU/Linux 8 (jessie) (Release date: 2016-02-26 ), using the following packages versions: Apache Ant(TM) v1.9.4, hostapd v2.3, Dnsmasq v2.72. 
+This documentation has been validated using the following packages versions: Apache Ant(TM) v1.9.4, hostapd v2.3, Dnsmasq v2.72. 
 Issues may be found for any other version of the software.
 <!-- eliminado "ifplugd 0.28-19" -->
 
-Then, you have to install the version 1.1.91 of the `network-manager` package, which, at the moment of this writing (March 23th, 2016) is in the _testing_ status. To do this you'll have to use [`apt-pinning`](https://wiki.debian.org/es/AptPreferences).
+Then, you have to install the version 1.1.94 of the `network-manager` package, which, at the moment of this writing (April 19th, 2016) is in the _testing_ status. To do this you'll have to use [`apt-pinning`](https://wiki.debian.org/es/AptPreferences).
 You have to configure the `/etc/apt/preferences` file with the following content:
 ```
 Package: * 
@@ -43,7 +51,7 @@ Package: *
 Pin: release o=Debian 
 Pin-Priority: -10 
 ```
-and the `/etc/apt/sources.list` file with the following content:
+and at the top of the `/etc/apt/sources.list` file, the following content:
 ```
 deb http://mirrordirector.raspbian.org/raspbian/ stable main contrib non-free rpi 
 deb http://mirrordirector.raspbian.org/raspbian/ testing main contrib non-free rpi 
@@ -62,9 +70,9 @@ Finally, you'll have to install the RockSaw library which is used to provide a M
 ```
 $ wget https://www.savarese.com/downloads/rocksaw/rocksaw-1.1.0-src.tar.gz
 $ tar -xzvpf rocksaw-1.1.0-src.tar.gz
-$ cd rocksaw-1.1.0-src
+$ cd rocksaw-1.1.0
 $ ant compile.jni #Compile jni code, jar is already included in GrcBoxServer.jar
-$ sudo cp lib/librocksaw.so /usr/lib/jni
+$ cp lib/librocksaw.so /usr/lib/jni
 ```
 
 
