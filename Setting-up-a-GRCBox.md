@@ -154,7 +154,7 @@ iface wlan0 inet static
 
 ### DNSMasq Configuration
 
-The `dnsmasq` daemon is in charge of DHCP and DNS requests. It is configured in `/etc/dnsmasq.conf`. In this file we only need to modify the DHCP range variable at line 157 which must match the public IP of the inner interface and **¿¿the interface??**. Concerning the DNS system, we also need to add a line on the /etc/hosts file to resolve the name “grcbox” to the public IP of the inner interface.
+The `dnsmasq` daemon is in charge of DHCP and DNS requests. It is configured in `/etc/dnsmasq.conf`. In this file we only need to modify the DHCP range variable at line 157 which must match the public IP of the inner interface. Concerning the DNS system, we also need to add a line on the /etc/hosts file to resolve the name `grcbox` to the public IP of the inner interface.
 
 ```
 #dnsmasq.conf
