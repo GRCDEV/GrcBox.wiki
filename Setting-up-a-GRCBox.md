@@ -2,7 +2,7 @@
 
 Before running the GRCBox Server, some setting must be performed. Your RPI device must have multiple (i.e., more than 2) USB wireless (WiFi/LTE) adaptors, one of these MUST be a WiFi adaptor (see [[which wireless adaptors to use]]). You have to be careful that your USB wireless adaptors must be named consistently across reboots (i.e., device `wlan1` must always be the same device). 
 
-This set-up can be done either [Manually](#manual-configuration) or using an [Install script](#install-script-configuration). 
+This set-up can be done either  using an [Install script](#install-script-configuration) or [Manually](#manual-configuration).
 
 
 <!-- section Install script configuration -->
