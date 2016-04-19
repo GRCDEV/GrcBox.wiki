@@ -1,9 +1,9 @@
 This page explains how to compile and run the GRCBoxServer in your RPI device. There is also a ready to run _image_ available which is not always updated to the latest `GRCBoxServer.jar` version but that will save you most of the configuration steps; go to the "[[Ready to Run Raspberry Pi 2 image]]" section to get information about it.
 
-The installation instruction are based on a [RASPBERRY PI 2 model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) using a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-03-18.
+The installation instruction are based on a [RASPBERRY PI 2 model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) (it should also work with a RASPBERRY PI 3 model B) using a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-03-18.
 We use a 8 GB SD card; before installing anything is better to expand the available filesystem to the maximum (`sudo raspi-config => Expand Filesystem`).
 
-We also assume that you are working as `root`(`$ sudo su -`). The RPI must have a connection to Internet via Ethernet.
+We also assume that you are working as `root` (`$ sudo su -`). The RPI must have a connection to Internet via Ethernet.
 Once installed the systems, please execute:
 
 ```
