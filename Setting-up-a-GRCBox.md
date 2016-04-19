@@ -16,10 +16,13 @@ To configure your GRCBox follow these steps:
 * Use `sudo su -` to get root credentials.
 * Create a directory named `install-gbox` and cd there.
 
-Now, the `InstallScript` script will create the required configuration files in the current running directory. Run it:
+Now, the `InstallScript` script will create the required configuration files in the current running directory. Execute it:
 
 ```
 $ /root/GrcBox/repository/InstallScript
+````
+You'll get: 
+```
 _______________________________________________________________________________
 * This is the GRCBox installation script.                                     *
 * This script will guide you through the GrcBox configuration.                *
