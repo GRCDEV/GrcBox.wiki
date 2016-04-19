@@ -51,7 +51,7 @@ Package: *
 Pin: release o=Debian 
 Pin-Priority: -10 
 ```
-and at the top of the `/etc/apt/sources.list` file, the following content:
+and insert at the top of the `/etc/apt/sources.list` file, the following content:
 ```
 deb http://mirrordirector.raspbian.org/raspbian/ stable main contrib non-free rpi 
 deb http://mirrordirector.raspbian.org/raspbian/ testing main contrib non-free rpi 
