@@ -114,8 +114,8 @@ Once you have finished configuring your ad-hoc networks, the script will ask you
 ## Manual configuration
 
 Beside having multiple (i.e., more than 2) USB wireless (WiFi/LTE) adaptors. [[Which wireless adaptors to use]]. You have to be careful that your USB wireless adaptors must be named consistently across reboots (i.e., device `wlan1` must always be the same device). 
-
 You must:
+
 1. Configure one of the USB wireless adaptors using `hostapd` to work as a WiFi access point.
 1. IP-forwarding must be activated.
 1. The reverse path filtering must be deactivated
