@@ -87,7 +87,7 @@ $ ant -f exportJar.xml
 
 Now you should have a `GrcBoxServer.jar` file in the root repository directory. 
 
-## Setting up a GRCBox
+## Setting up the GRCBox
 
 Before you can run a GRCBox some configuration must be done. 
 
@@ -118,8 +118,10 @@ Once you have installed and configured all the dependencies you will be able to 
 
 The server must be run as root. Execute it by doing:
 
+```
 $ java -jar GrcBoxServer.jar
 ```
+
 <!-- LD_LIBRARY_PATH=/usr/lib/jni in front it seems that is not required -->
 
 The server currently is quite verbose, next versions will allow to vary the amount of information printed. You'll get something similar to:
