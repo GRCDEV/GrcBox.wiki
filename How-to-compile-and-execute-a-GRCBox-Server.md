@@ -114,9 +114,10 @@ The server will only listen for requests from the inner interfaces.
 
 
 # Running the GRCBoxServer
-Once you have installed and configured all the dependencies you will be able to run the GRCBoxServer. Once the server is running, smartphones associated to your AP should be able to browse the Internet.
+Once you have installed and configured all the dependencies you will be able to run the GRCBoxServer. Once the server is running, smartphones associated to your inner interface should be able to browse the Internet.
+The server must be run as root. 
 
-The server must be run as root. Execute it by doing:
+Execute it by doing:
 
 ```
 $ java -jar GrcBoxServer.jar
@@ -189,7 +190,7 @@ INFO: Interface has changed wlan1
 If you are using a RaspberryPi with USB interface you recommend you to have as stable as possible configuration. The RaspberryPis tend to _lose_ interfaces :(.
 
 ## Starting the GRCBoxServer at startup
-There are several solutions to run the GRCBoxServer at startup. We have chosen to create an script in the `/root` directory and add it to the `etc/rc.local/` file. Both files look as following:
+There are several solutions to run the GRCBoxServer at startup. We have chosen to create a script in the `/root` directory and add it to the `etc/rc.local/` file. These files look as follows:
 
 ```
 # cat runGrcBox 
