@@ -89,14 +89,10 @@ Now you should have a `GrcBoxServer.jar` file in the root repository directory.
 
 ## Setting up a GRCBox
 
-Before you can run a GRCBox some configuration must be done. Follow the instructions in the "[[Setting up a GRCBox]]" section.
+Before you can run a GRCBox some configuration must be done. 
 
-
-## Running and Configuring the GRCBoxServer
-Once you have installed and configured all the dependencies you will be able to run the GRCBoxServer, but first you need to configure it.
-
-###Configuring the GRCBoxServer
-A configuration file called `config.json` must be present in the running directory. The example `config.json` file available in the repository contains the following:
+1. First, follow the instructions in the "[[Setting up a GRCBox]]" section.
+1. Then, create the configuration file `config.json` in the running directory. There is an example `config.json` file available in the `GrcBox/repository` folder. It contains the following:
 
 ```
 {  
@@ -116,12 +112,12 @@ Where:
 ```
 The server will only listen for requests from the inner interfaces.
 
-### Running the GRCBoxServer
 
-The server must be run as root. Once the server is running, smartphones associated to your AP must be able to browse the Internet.
+# Running the GRCBoxServer
+Once you have installed and configured all the dependencies you will be able to run the GRCBoxServer. Once the server is running, smartphones associated to your AP should be able to browse the Internet.
 
-To run the server we need to load the JNI library to our path. Execute it by doing:
-```
+The server must be run as root. Execute it by doing:
+
 $ java -jar GrcBoxServer.jar
 ```
 <!-- LD_LIBRARY_PATH=/usr/lib/jni in front it seems that is not required -->
@@ -152,7 +148,7 @@ Jul 10, 2015 9:36:11 AM org.restlet.engine.connector.NetServerHelper start
 INFO: Starting the internal [HTTP/1.1] server on port 8080
 ```
 
-The GRCBoxServer is designed to recognize changes on the interfaces, when an interface goes down it will be detected:
+The GRCBoxServer is designed to recognise changes on the interfaces, when an interface goes down it will be detected:
 
 ```
 Jul 10, 2015 9:38:34 AM es.upv.grc.grcbox.server.networkInterfaces.NetworkInterfaceManager updateDevStatus
@@ -191,7 +187,7 @@ INFO: Interface has changed wlan1
 If you are using a RaspberryPi with USB interface you recommend you to have as stable as possible configuration. The RaspberryPis tend to _lose_ interfaces :(.
 
 ## Starting the GRCBoxServer at startup
-there are several solutions to run the GRCBoxServer at startup. We have chosen to create an script in the `/root` directory and add it to the `etc/rc.local/` file. both files look as following:
+There are several solutions to run the GRCBoxServer at startup. We have chosen to create an script in the `/root` directory and add it to the `etc/rc.local/` file. Both files look as following:
 
 ```
 # cat runGrcBox 
