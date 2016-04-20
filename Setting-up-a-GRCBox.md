@@ -183,8 +183,3 @@ net.ipv4.ip_forward=1
 net.ipv6.conf.all.forwarding=1
 ```
 
-## Where to go now
-
-After the files have been copied, you can reboot your GRCBox and connect to your inner network with any device.
-
-The image has been configure to auto load the modules required for VoIp, so now you can run [[The VoIP Call Example]]
