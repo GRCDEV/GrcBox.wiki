@@ -1,6 +1,6 @@
 This page explains how to compile and run the GRCBoxServer in your RPI device. There is also a ready to run _image_ available which is not always updated to the latest `GRCBoxServer.jar` version but that will save you most of the configuration steps; go to the "[[Ready to Run Raspberry Pi 2 image]]" section to get information about it.
 
-The installation instruction are based on a [RASPBERRY PI 2 model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) (it should also work with a RASPBERRY PI 3 model B) using a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-03-18.
+This installation instructions are based on a [RASPBERRY PI 2 model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) (it should also work with a RASPBERRY PI 3 model B) using a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-03-18.
 We use a 8 GB SD card; before installing anything is better to expand the available filesystem to the maximum (`sudo raspi-config => Expand Filesystem`).
 
 We also assume that you are working as `root` (`$ sudo su -`). The RPI must have a connection to Internet via Ethernet.
@@ -18,14 +18,11 @@ Compiling the GrcBoxServer requires various packages to be installed from the De
 First of all you need the version 8 of the Java JDK, so:
 ```
 $ apt-get install openjdk-8-jdk
-```
-Infos on how to configure the correct version can be found [here](http://www.savagehomeautomation.com/raspi-jdk8). 
-Something similar to the code below should work:
-```
 $ export JAVA_HOME="/usr/lib/jvm/java-8-openjdk-armhf"
 $ export PATH=$PATH:$JAVA_HOME/bin 
 $ export JDK_HOME=$JAVA_HOME
 ```
+(More infos on how to configure the correct version can be found [here](http://www.savagehomeautomation.com/raspi-jdk8).) 
 <!-- maybe is not necessary $ sudo update-java-alternatives -s java-1.8.0-openjdk-armhf -->
 
 Then you'll need to install the following packages:
@@ -62,7 +59,7 @@ then execute:
 $ aptitude update
 $ aptitude install -t testing network-manager
 ```
-The first option should be the proper one. Then you'll have to reboot.
+The first option you'll be offered should be the proper one. Then you'll have to reboot.
 
 
 Finally, you'll have to install the RockSaw library which is used to provide a MulticastProxy needed for MulticastRules. RockSaw is a simple API for performing network I/O with raw sockets in Java. To install the RockSaw library follow these steps:
@@ -71,7 +68,7 @@ Finally, you'll have to install the RockSaw library which is used to provide a M
 $ wget https://www.savarese.com/downloads/rocksaw/rocksaw-1.1.0-src.tar.gz
 $ tar -xzvpf rocksaw-1.1.0-src.tar.gz
 $ cd rocksaw-1.1.0
-$ ant compile.jni #Compile jni code, jar is already included in GrcBoxServer.jar
+$ ant compile.jni
 $ cp lib/librocksaw.so /usr/lib/jni
 ```
 
@@ -124,9 +121,11 @@ The server must be run as root. Once the server is running, smartphones associat
 
 To run the server we need to load the JNI library to our path. Execute it by doing:
 ```
-$ LD_LIBRARY_PATH=/usr/lib/jni java -jar GrcBoxServer.jar
+$ java -jar GrcBoxServer.jar
 ```
-The server currently is quite verbose, next version will allow to vary the amount of information printed. You'll get something similar to:
+<!-- LD_LIBRARY_PATH=/usr/lib/jni in front it seems that is not required -->
+
+The server currently is quite verbose, next versions will allow to vary the amount of information printed. You'll get something similar to:
 ```
 Jul 10, 2015 9:36:05 AM es.upv.grc.grcbox.server.GrcBoxServerApplication main
 INFO: Working Directory = /root
