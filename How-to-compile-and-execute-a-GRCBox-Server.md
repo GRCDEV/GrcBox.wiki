@@ -72,13 +72,14 @@ $ ant compile.jni
 $ cp lib/librocksaw.so /usr/lib/jni
 ```
 
-In case `www.savarese.com` is not working, a copy of the library is available in the `GrcBox` folders.
+Remember to check that the `java` environment variables (`JAVA_HOME; PATH; JDK_HOME`) are properly set. 
+In case `www.savarese.com` is not working, a copy of the library is available in the `GrcBox/repository` folder.
 
 ## Compiling the GRCBox Server
-This document assumes that you got the code and read the "[[Getting the GRCBox code]]" section.
-We also assume that you are working as `root`(`$ sudo su -`).
+Please read the "[[Getting the GRCBox code]]" section to obtain a copy of the source code. 
+We still assume that you are working as `root`(`$ sudo su -`).
 
-Now, with a terminal at the `GrcBoxServer` folder execute the following:
+Now, with a terminal in the `GrcBox/GrcBoxServer` folder execute the following:
 ```
 $ ant -f build.xml
 $ ant -f exportJar.xml
