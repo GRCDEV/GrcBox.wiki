@@ -97,7 +97,7 @@ There is a image available with all the preceding steps executed here.
 
 Before you can run a GRCBox some configuration must be done. 
 
-1. First, follow the instructions in the "[[Setting up a GRCBox]]" section.
+1. First, follow the instructions in the "[[GRCBox network devices configuration]]" section.
 1. Then, create the configuration file `config.json` in the running directory. There is an example `config.json` file available in the `GrcBox/repository` folder. It contains the following:
 
 ```
