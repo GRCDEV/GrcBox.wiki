@@ -4,7 +4,7 @@ communication support. In the Publications paragraph below, you'll find links to
 
 The objectives of this wiki is to give the guidelines to build a GRCBox based system. 
 
-Read the [[How to set-up, configure and execute a GRCBox Server]] section to prepare a Raspberry Pi to work as a GRCBox Server starting from scratch.
+**Read the [[How to set-up, configure and execute a GRCBox Server]] section to prepare a Raspberry Pi to work as a GRCBox Server starting from scratch.**
 
 Once you have your GRCBox running you may want to test it with [[The VoIP Call Example]].
 
