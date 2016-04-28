@@ -2,11 +2,9 @@
 The GRCBox offers an architecture that extends the in-vehicle connectivity by providing both inter- and intra-vehicular
 communication support. In the Publications paragraph below, you'll find links to papers that explain in detail what the GRCBox is and what you can expect from it.
 
-The objectives of this wiki is to give the guidelines to build a GRCBox based system. You have two options:
+The objectives of this wiki is to give the guidelines to build a GRCBox based system. 
 
-1. You can download our ready-to-install [[RaspberryPi2 image | Ready to Run Raspberry Pi 2 image]].
-
-2. Or, you can install a GRCBox from scratch, by  "[[Getting the GRCBox code]]" and then proceeding to "[[How to compile and execute a GRCBox Server]]". 
+Read the [[How to set-up, configure and execute a GRCBox Server]] section to prepare a Raspberry Pi to work as a GRCBox Server starting from scratch.
 
 Once you have your GRCBox running you may want to test it with [[The VoIP Call Example]].
 
