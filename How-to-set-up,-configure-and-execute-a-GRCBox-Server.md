@@ -91,7 +91,7 @@ Now you should have a `GrcBoxServer.jar` file in the root repository directory.
 There is a image available with all the preceding steps executed here.
 
 
-## Setting up the GRCBox
+## Configuring the GRCBoxServer
 
 Before you can run a GRCBox some configuration must be done. 
 
