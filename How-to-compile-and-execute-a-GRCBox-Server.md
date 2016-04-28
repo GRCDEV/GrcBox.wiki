@@ -1,16 +1,17 @@
-This page explains how to compile and run the GRCBoxServer in your RPI device. There is also a ready to run _image_ available which is not always updated to the latest `GRCBoxServer.jar` version but that will save you most of the configuration steps; go to the "[[Ready to Run Raspberry Pi 2 image]]" section to get information about it.
-
-This installation instructions are based on a [RASPBERRY PI 2 model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) (it should also work with a RASPBERRY PI 3 model B) using a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-03-18.
+This page explains how to (1) set up a Raspberry Pi and (2) how to compile and run the GRCBoxServer in it. The installation instructions are based on a [RASPBERRY PI 2 model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) (it should also work with a RASPBERRY PI 3 model B) using a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-03-18.
 We use a 8 GB SD card; before installing anything is better to expand the available filesystem to the maximum (`sudo raspi-config => Expand Filesystem`).
 
-We also assume that you are working as `root` (`$ sudo su -`). The RPI must have a connection to Internet via Ethernet.
-Once installed the new system, please execute:
+(_Note: there is also a ready to run image available which is not always updated to the latest `GRCBoxServer` version but that will save you most of the configuration steps; go to the "[[Ready to Run Raspberry Pi 2 image]]" section to get information about it._)
+
+# Setting-up a Raspberry Pi
+
+We assume that you are working as `root` (`$ sudo su -`). The RPI must have a connection to Internet via Ethernet.
+Once installed the OS, please execute:
 
 ```
 $ apt-get update
 $ apt-get install git
 ```
-
 ## Installing the required packages and software
 
 Compiling the GrcBoxServer requires various packages to be installed from the Debian repository.
@@ -86,6 +87,9 @@ $ ant -f exportJar.xml
 ```
 
 Now you should have a `GrcBoxServer.jar` file in the root repository directory. 
+
+There is a image available with all the preceding steps executed here.
+
 
 ## Setting up the GRCBox
 
