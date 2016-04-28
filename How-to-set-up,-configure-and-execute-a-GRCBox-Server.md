@@ -1,9 +1,9 @@
 This page explains how to (1) set up a Raspberry Pi and (2) how to compile and run the GRCBoxServer in it. The installation instructions are based on a [RASPBERRY PI 2 model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) (it should also work with a RASPBERRY PI 3 model B) using a [Raspbian Jessie **Lite**](https://www.raspberrypi.org/downloads/raspbian/) Release date: 2016-03-18.
 We use a 8 GB SD card; before installing anything is better to expand the available filesystem to the maximum (`sudo raspi-config => Expand Filesystem`).
 
-_Note: there is also a ready to run image available which is not always updated to the latest `GRCBoxServer` version but that will save you most of the configuration steps_; see here [[pre-installed (26 Oct 2015) image| http://www.grc.upv.es/software/grcbox/GRCBoxImage-20152610.img.tar.gz]]
+_Note: there is also a [[ready to run image (26 Oct 2015) image| http://www.grc.upv.es/software/grcbox/GRCBoxImage-20152610.img.tar.gz]] available which is not always updated to the latest `GRCBoxServer` version but that will save you most of the configuration steps_
 
-`$ wget http://www.grc.upv.es/software/grcbox/GRCBoxImage-20152610.img.tar.gz`
+<!-- `$ wget http://www.grc.upv.es/software/grcbox/GRCBoxImage-20152610.img.tar.gz` -->
 
 # Setting-up a Raspberry Pi
 
