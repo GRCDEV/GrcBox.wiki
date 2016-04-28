@@ -8,9 +8,9 @@ Read the [[How to set-up, configure and execute a GRCBox Server]] section to pre
 
 Once you have your GRCBox running you may want to test it with [[The VoIP Call Example]].
 
-* If you want to develop your own applications go to [[How to Create your Own GRCBox Application]].
+If you want to develop your own applications go to [[How to Create your Own GRCBox Application]].
 
-* If you want to help or take care of the development of the GRCBox go to [[How the GRCBox Server Works]]. If there is some error in the Wiki or you have any problem compiling, installing, or running the GRCBox or developing your own GRCBox application, **open a new issue** or **make a fork and a pull request**.
+If you want to help or take care of the development of the GRCBox go to [[How the GRCBox Server Works]]. If there is some error in the Wiki or you have any problem compiling, installing, or running the GRCBox or developing your own GRCBox application, **open a new issue** or **make a fork and a pull request**.
 
 ## Publications
 
