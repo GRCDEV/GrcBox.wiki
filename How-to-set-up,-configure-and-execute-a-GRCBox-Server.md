@@ -90,7 +90,7 @@ $ ant -f exportJar.xml
 
 Now you should have a `GrcBoxServer.jar` file in the root repository directory. 
 
-_There is an [[image available| http://www.grc.upv.es/software/grcbox/grcbox_jl20160318_8gb.img.zip]] prepared according to  all the preceding steps. Once installed, first execute a `git pull` in the GrcBox directory to get the latest update of the code._
+<strong>NOTE:</strong> _There is an [[image available| http://www.grc.upv.es/software/grcbox/grcbox_jl20160318_8gb.img.zip]] prepared according to  all the preceding steps. Once installed, first execute a `git pull` in the GrcBox directory to get the latest update of the code._
 
 
 ## Configuring the GRCBoxServer
