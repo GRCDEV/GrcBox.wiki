@@ -196,10 +196,10 @@ INFO: Interface has changed wlan1
 If you are using a RaspberryPi with USB interface you recommend you to have as stable as possible configuration. The RaspberryPis tend to _lose_ interfaces :(.
 
 ## Starting the GRCBoxServer at startup
-There are several solutions to run the GRCBoxServer at startup. We have chosen to create a script in the `/root` directory and add it to the `etc/rc.local/` file. These files look as follows:
+There are several solutions to run the GRCBoxServer at startup. One possibility id the script that you can find the in the `GrcBox/repository/`. Copy it in the `/root` directory and add it to the `/etc/rc.local/` file.
+This file looks as follows:
 
 ```
-# cat runGrcBox 
 #!/bin/sh
 #
 # Automatically start the GrcBoxServer
@@ -207,6 +207,8 @@ There are several solutions to run the GRCBoxServer at startup. We have chosen t
 cd /root
 LD_LIBRARY_PATH=/usr/lib/jni java -jar /root/GrcBoxServer.jar 1>/root/grcBoxServer.log  2>/root/grcBoxServer.err.log &
 ```
+
+_OTHER OPTIONS_
 
 ```
 # cat connectTestVANET 
