@@ -2,13 +2,10 @@
 
 ***
 
-[[How to set up, configure and execute a GRCBox Server]]
-
-[[GRCBox network devices configuration]]
-
-[[Which wireless adaptors to use]]
-
-[[Getting the GRCBox code]]
+* [[How to set up, configure and execute a GRCBox Server]]
+* [[GRCBox network devices configuration]]
+* [[Which wireless adaptors to use]]
+* [[Getting the GRCBox code]]
 
 ***
 
