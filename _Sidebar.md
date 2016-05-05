@@ -9,10 +9,7 @@
 
 ***
 
-[[How the GRCBox Server Works]]
-
-[[How to Create your Own GRCBox Application]]
-
-[[The VoIP Call Example]]
-
-[[The GRCBox Testbed]]
+* [[How the GRCBox Server Works]]
+* [[How to Create your Own GRCBox Application]]
+* [[The VoIP Call Example]]
+* [[The GRCBox Testbed]]
