@@ -66,7 +66,7 @@ Write a channel
 Configuring hostapd for interface  wlan0
 ```
 
-The,, it'll configure the network and the DNSmasq daemon:
+Then, it'll configure the network and the DNSmasq daemon:
 
 ```
 Configuring hostapd for interface  wlan0
