@@ -43,7 +43,7 @@ Your current interface naming will be made permanent
 Hit ENTER to start configuring this box
 ```
 
-First it checks the existence of the RockShaw library. If it is properly installed you should see:
+First it checks the existence of the RockSaw library. If it is properly installed you should see:
 ```
 Checking RockSaw Library installation...
 librocksaw.so seems to be installed properly.
