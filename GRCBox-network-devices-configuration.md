@@ -17,32 +17,30 @@ To configure your GRCBox follow these steps:
 Now, the `InstallScript` script will create the required configuration files in the current running directory. Execute it:
 
 ```
-$ /root/GrcBox/repository/InstallScript
+$ /root/GrcBox/repository/InstallScript_v1.sh
 ````
 You'll get: 
 ```
 _______________________________________________________________________________
-* This is the GRCBox installation script.                                     *
-* This script will guide you through the GrcBox configuration.                *
-
-#############################################################################
-## By default it creates configuration files in the local directory.
-## Use -P to store configuration files and change the system 
-## configuration.
-#############################################################################
+* InstalScript: GRCBox installation script.                                   
+* This script will guide you through the GrcBox network devices configuration. 
+  By default it creates configuration files in the local directory.
 
 It will cover the following steps:
-1) Detect your USB WiFi dongles and assign them permanent names
+1) Detect your network interfaces and assign them permanent names
 2) Give a new SSID to your GrcBox's inner network and configure the hostapd
 daemon with the default connfiguration
 3) Assign a static IP address to your inner interface and configure dnsmasq to
 resolve the name grcbox to that address
-4) Check the RockSaw  Library installation
-5) Configure an Ad-Hoc network with static IP addressing and channel
+4) Configure an Ad-Hoc network with static IP addressing and channel
+5) Check and activate IP routing
 6) Create a runGrcBox script and add it to the rc.local script
-7) Check and activate IP routing
-Detecting your wifi cards. Please connect the wifi dongles...
-Press ENTER to start:
+
+########################################################################
+
+Your current interface naming will be made permanent
+
+Hit ENTER to start configuring this box
 ```
 Wait a few seconds and press ENTER.
 
