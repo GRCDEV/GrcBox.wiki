@@ -42,11 +42,18 @@ Your current interface naming will be made permanent
 
 Hit ENTER to start configuring this box
 ```
-Wait a few seconds and press ENTER.
 
-Then the script will now configure the hostapd daemon. First it will list your interfaces and ask you to select the inner interface, a ssid, and a channel for the inner network:
+First it checks the existence of the RockShaw library. If it is properly installed you should see:
+```
+Checking RockSaw Library installation...
+librocksaw.so seems to be installed properly.
+Press ENTER to continue
+```
+
+The script will now configure the hostapd daemon. First it will list your interfaces and ask you to select the inner interface, a ssid, and a channel for the inner network:
 
 ```
+Hostapd configuration
 Which interface should be your inner interface?
 0)wlan0
 1)wlan1
@@ -58,7 +65,8 @@ Write a channel
 1
 Configuring hostapd for interface  wlan0
 ```
-The next step is to configure the network and the DNSmasq daemon:
+
+The,, it'll configure the network and the DNSmasq daemon:
 
 ```
 Configuring hostapd for interface  wlan0
@@ -67,23 +75,15 @@ Introduce the network IP address/mask:(192.168.42.0/24)
 ```
 At this point, you can define the IP of your inner network or use the default value. You must enter the address network IP using the notation `<addr>/<mask>`.
 
-Then it will check the existence of the RockShaw library:
-```
-Checking RockSaw Library installation...
-librocksaw.so not found. Check your RockSaw library installation.
-Press ENTER to continue
-```
-Then it will check if the IP routing has been configured
+Then it will check if IP routing has been configured and add the required code:
 ```
 Checking Ip routing configuration
-Ip Routing has not been properly configured
-Add the following lines to your /etc/sysctl.conf file
+IP Routing is not properly configured. Adding the following lines to the /etc/sysctl.conf file to enable it
 net.ipv4.conf.default.rp_filter=0
 net.ipv4.conf.all.rp_filter=0
 net.ipv4.ip_forward=1
 net.ipv6.conf.all.forwarding=1
 ```
-In case the IP routing is not properly configured it will show you the options you should add to your sysctl.conf file.
 
 Finally, it will ask you if you want to configure an ad-hoc network:
 ```
