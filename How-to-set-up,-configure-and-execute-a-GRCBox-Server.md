@@ -202,7 +202,7 @@ Check the `GrcBox/repository/` directory and the `/root` directory for the corre
 
 
 
-This `runGrcBox.sh` file looks as follows:
+The `runGrcBox.sh` file looks as follows:
 
 ```
 #!/bin/sh
