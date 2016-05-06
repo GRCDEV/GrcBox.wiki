@@ -196,8 +196,13 @@ INFO: Interface has changed wlan1
 If you are using a RaspberryPi with USB interface you recommend you to have as stable as possible configuration. The RaspberryPis tend to _lose_ interfaces :(.
 
 ## Starting the GRCBoxServer at startup
-There are several solutions to run the GRCBoxServer at startup. One possibility id the script that you can find the in the `GrcBox/repository/`. Copy it in the `/root` directory and add it to the `/etc/rc.local/` file.
-This file looks as follows:
+The InstallScript modifies the `/etc/rc.local/` file to run the GRCBoxServer at startup. Moreover, one line is added for each ad-hoc networks.
+
+Check the `GrcBox/repository/` directory and the `/root` directory for the corresponding files.
+
+
+
+This `runGrcBox.sh` file looks as follows:
 
 ```
 #!/bin/sh
@@ -208,7 +213,7 @@ cd /root
 LD_LIBRARY_PATH=/usr/lib/jni java -jar /root/GrcBoxServer.jar 1>/root/grcBoxServer.log  2>/root/grcBoxServer.err.log &
 ```
 
-_OTHER OPTIONS_
+A file to activate an ad-hoc network looks as follows:
 
 ```
 # cat connectTestVANET 
@@ -225,33 +230,5 @@ do
  sleep 15
 done
 
-exit 0
-```
-
-```
-# cat /etc/rc.local 
-#!/bin/sh -e
-#
-# rc.local
-#
-# This script is executed at the end of each multiuser runlevel.
-# Make sure that the script will "exit 0" on success or any other
-# value on error.
-#
-# In order to enable or disable this script just change the execution
-# bits.
-#
-# By default this script does nothing.
-
-# Print the IP address
-_IP=$(hostname -I) || true
-if [ "$_IP" ]; then
-  printf "My IP address is %s\n" "$_IP"
-fi
-
-printf "Connecting to testVANET ad-hoc network"
-/root/connectTestVANET &
-printf "Launching the GrcBoxServer logging to /root/GrcBoxServer.log"
-/root/runGrcBox &
 exit 0
 ```
